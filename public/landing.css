@@ -1,0 +1,25 @@
+div{
+    border-radius: 10px;
+    background-color:rgba(0, 0, 0, 0.3);
+    width: 500px;
+    height: 400px;
+    margin: 100px;
+    padding: 50px;
+}
+body{
+    background-image: url("https://i.pinimg.com/736x/40/26/9f/40269f838e7294a13559ce7183f54b1f.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+}
+button a{
+    text-decoration: none;  
+    color: white;
+}
+button{
+    background-color: lightgreen;
+    border-radius: 5px;
+    border: 1px lightgreen solid;
+    padding: 10px;
+}
+
