@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>CONTACT PAGE</title>
+        <style>
+        </style>
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body>
+        <div class="container">
+  <br>
+  <br>
+  <div id="message-box"></div>
+  <br>
+  <br>
+  
+  <form action = "/contact" method ="POST" class="was-validated">
+    <div class="form-group">
+      <label for="uname">Username:</label>
+      <input type="text" class="form-control" id="uname" placeholder="Enter username" name="uname" required>
+      <div class="valid-feedback">Valid.</div>
+      <div class="invalid-feedback">Please fill out this field.</div>
+    </div>
+    <div class="form-group">
+      <label for="eml">Email:</label>
+      <input type="email" class="form-control" id="eml" placeholder="Enter Email" name="emil" required>
+      <div class="valid-feedback">Valid.</div>
+      <div class="invalid-feedback">Please fill out this field.</div>
+    </div>
+    <textarea name="message" placeholder="Please Enter a Message" required></textarea><br><br>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
+        </body>
+    </body>
+</html>
